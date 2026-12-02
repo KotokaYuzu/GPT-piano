@@ -1,6 +1,7 @@
 # GPT 钢琴演奏 · FreePiano
 
 Windows 自动钢琴演奏工具。支持导入 MIDI 和 JSON 曲谱，通过 FreePiano 发声，并提供悬浮键盘和钢琴可视化。
+!!本项目只是帮助有类似想法的朋友解决vibecoding的前期步骤，如果在实际使用的过程中有任何问题或者BUG，可以使用自己的Agent修复！！
 
 ## 下载与使用
 
