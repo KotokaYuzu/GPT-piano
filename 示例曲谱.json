@@ -1,0 +1,10 @@
+{
+  "title": "四音测试句",
+  "bpm": 100,
+  "score": [
+    {"at": 0, "midi": 60, "duration": 0.8, "velocity": 68, "voice": "melody"},
+    {"at": 1, "midi": 64, "duration": 0.8, "velocity": 72, "voice": "melody"},
+    {"at": 2, "midi": 67, "duration": 0.8, "velocity": 78, "voice": "melody"},
+    {"at": 3, "midi": 72, "duration": 1.5, "velocity": 72, "voice": "melody"}
+  ]
+}

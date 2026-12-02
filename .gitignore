@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+/build/
+/dist/
+/artifacts/
+/data/*
+!/data/public-songs.json
+/FreePiano/
+*.exe
+*.sf2
+*.sfz
+*.log
+.env*

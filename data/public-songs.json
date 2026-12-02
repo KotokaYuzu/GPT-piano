@@ -1,0 +1,3195 @@
+[
+  {
+    "id": "window-lights",
+    "title": "灯火落在窗沿 · 原创",
+    "subtitle": "24小节原创钢琴独奏；主题、展开、回归，默认95%约1分20秒",
+    "score": [
+      {
+        "at": 0.0,
+        "midi": 38,
+        "duration": 1.7,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 38,
+        "sourceAt": 0.0,
+        "voice": "piano"
+      },
+      {
+        "at": 0.0,
+        "midi": 78,
+        "duration": 0.9395833333333333,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 0.0,
+        "voice": "piano"
+      },
+      {
+        "at": 0.5,
+        "midi": 54,
+        "duration": 0.6499999999999999,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 0.5,
+        "voice": "piano"
+      },
+      {
+        "at": 1.0,
+        "midi": 57,
+        "duration": 0.6499999999999999,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 1.0,
+        "voice": "piano"
+      },
+      {
+        "at": 1.0,
+        "midi": 76,
+        "duration": 0.4697916666666666,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 1.0,
+        "voice": "piano"
+      },
+      {
+        "at": 1.5,
+        "midi": 61,
+        "duration": 0.6499999999999999,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 1.5,
+        "voice": "piano"
+      },
+      {
+        "at": 1.5,
+        "midi": 73,
+        "duration": 0.4697916666666666,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 1.5,
+        "voice": "piano"
+      },
+      {
+        "at": 2.0,
+        "midi": 54,
+        "duration": 0.6499999999999999,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 2.0,
+        "voice": "piano"
+      },
+      {
+        "at": 2.0,
+        "midi": 69,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 2.0,
+        "voice": "piano"
+      },
+      {
+        "at": 2.5,
+        "midi": 57,
+        "duration": 0.6499999999999999,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 2.5,
+        "voice": "piano"
+      },
+      {
+        "at": 3.0,
+        "midi": 61,
+        "duration": 0.6499999999999999,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 3.0,
+        "voice": "piano"
+      },
+      {
+        "at": 3.0,
+        "midi": 73,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 3.0,
+        "voice": "piano"
+      },
+      {
+        "at": 3.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 3.5,
+        "voice": "piano"
+      },
+      {
+        "at": 4.0,
+        "midi": 37,
+        "duration": 1.7000000000000002,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 37,
+        "sourceAt": 4.0,
+        "voice": "piano"
+      },
+      {
+        "at": 4.0,
+        "midi": 76,
+        "duration": 1.4104166666666664,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 4.0,
+        "voice": "piano"
+      },
+      {
+        "at": 4.5,
+        "midi": 52,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 4.5,
+        "voice": "piano"
+      },
+      {
+        "at": 5.0,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 5.0,
+        "voice": "piano"
+      },
+      {
+        "at": 5.5,
+        "midi": 61,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 5.5,
+        "voice": "piano"
+      },
+      {
+        "at": 5.5,
+        "midi": 78,
+        "duration": 0.4697916666666666,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 5.5,
+        "voice": "piano"
+      },
+      {
+        "at": 6.0,
+        "midi": 52,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 6.0,
+        "voice": "piano"
+      },
+      {
+        "at": 6.0,
+        "midi": 81,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 6.0,
+        "voice": "piano"
+      },
+      {
+        "at": 6.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 6.5,
+        "voice": "piano"
+      },
+      {
+        "at": 7.0,
+        "midi": 61,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 7.0,
+        "voice": "piano"
+      },
+      {
+        "at": 7.0,
+        "midi": 78,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 7.0,
+        "voice": "piano"
+      },
+      {
+        "at": 7.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 7.5,
+        "voice": "piano"
+      },
+      {
+        "at": 8.0,
+        "midi": 47,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 47,
+        "sourceAt": 8.0,
+        "voice": "piano"
+      },
+      {
+        "at": 8.0,
+        "midi": 76,
+        "duration": 0.9395833333333332,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 8.0,
+        "voice": "piano"
+      },
+      {
+        "at": 8.5,
+        "midi": 54,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 8.5,
+        "voice": "piano"
+      },
+      {
+        "at": 9.0,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 9.0,
+        "voice": "piano"
+      },
+      {
+        "at": 9.0,
+        "midi": 73,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 9.0,
+        "voice": "piano"
+      },
+      {
+        "at": 9.5,
+        "midi": 62,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 9.5,
+        "voice": "piano"
+      },
+      {
+        "at": 10.0,
+        "midi": 54,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 10.0,
+        "voice": "piano"
+      },
+      {
+        "at": 10.0,
+        "midi": 71,
+        "duration": 0.4697916666666675,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 10.0,
+        "voice": "piano"
+      },
+      {
+        "at": 10.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 10.5,
+        "voice": "piano"
+      },
+      {
+        "at": 10.5,
+        "midi": 73,
+        "duration": 0.4697916666666675,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 10.5,
+        "voice": "piano"
+      },
+      {
+        "at": 11.0,
+        "midi": 62,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 11.0,
+        "voice": "piano"
+      },
+      {
+        "at": 11.0,
+        "midi": 76,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 11.0,
+        "voice": "piano"
+      },
+      {
+        "at": 11.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 11.5,
+        "voice": "piano"
+      },
+      {
+        "at": 12.0,
+        "midi": 42,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 42,
+        "sourceAt": 12.0,
+        "voice": "piano"
+      },
+      {
+        "at": 12.0,
+        "midi": 73,
+        "duration": 1.880208333333334,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 12.0,
+        "voice": "piano"
+      },
+      {
+        "at": 12.5,
+        "midi": 52,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 12.5,
+        "voice": "piano"
+      },
+      {
+        "at": 13.0,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 13.0,
+        "voice": "piano"
+      },
+      {
+        "at": 13.5,
+        "midi": 61,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 13.5,
+        "voice": "piano"
+      },
+      {
+        "at": 14.0,
+        "midi": 52,
+        "duration": 0.6500000000000004,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 14.0,
+        "voice": "piano"
+      },
+      {
+        "at": 14.0,
+        "midi": 69,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 14.0,
+        "voice": "piano"
+      },
+      {
+        "at": 14.5,
+        "midi": 57,
+        "duration": 0.6500000000000004,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 14.5,
+        "voice": "piano"
+      },
+      {
+        "at": 15.0,
+        "midi": 61,
+        "duration": 0.6500000000000004,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 15.0,
+        "voice": "piano"
+      },
+      {
+        "at": 15.0,
+        "midi": 66,
+        "duration": 0.9395833333333332,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 15.0,
+        "voice": "piano"
+      },
+      {
+        "at": 15.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 15.5,
+        "voice": "piano"
+      },
+      {
+        "at": 16.0,
+        "midi": 43,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 43,
+        "sourceAt": 16.0,
+        "voice": "piano"
+      },
+      {
+        "at": 16.0,
+        "midi": 71,
+        "duration": 0.939583333333335,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 16.0,
+        "voice": "piano"
+      },
+      {
+        "at": 16.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 16.5,
+        "voice": "piano"
+      },
+      {
+        "at": 17.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 17.0,
+        "voice": "piano"
+      },
+      {
+        "at": 17.0,
+        "midi": 73,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 17.0,
+        "voice": "piano"
+      },
+      {
+        "at": 17.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 17.5,
+        "voice": "piano"
+      },
+      {
+        "at": 17.5,
+        "midi": 74,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 17.5,
+        "voice": "piano"
+      },
+      {
+        "at": 18.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 18.0,
+        "voice": "piano"
+      },
+      {
+        "at": 18.0,
+        "midi": 78,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 18.0,
+        "voice": "piano"
+      },
+      {
+        "at": 18.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 18.5,
+        "voice": "piano"
+      },
+      {
+        "at": 19.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 19.0,
+        "voice": "piano"
+      },
+      {
+        "at": 19.0,
+        "midi": 76,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 19.0,
+        "voice": "piano"
+      },
+      {
+        "at": 19.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 19.5,
+        "voice": "piano"
+      },
+      {
+        "at": 20.0,
+        "midi": 42,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 42,
+        "sourceAt": 20.0,
+        "voice": "piano"
+      },
+      {
+        "at": 20.0,
+        "midi": 73,
+        "duration": 1.4104166666666664,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 20.0,
+        "voice": "piano"
+      },
+      {
+        "at": 20.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 20.5,
+        "voice": "piano"
+      },
+      {
+        "at": 21.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 21.0,
+        "voice": "piano"
+      },
+      {
+        "at": 21.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 21.5,
+        "voice": "piano"
+      },
+      {
+        "at": 21.5,
+        "midi": 71,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 21.5,
+        "voice": "piano"
+      },
+      {
+        "at": 22.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 22.0,
+        "voice": "piano"
+      },
+      {
+        "at": 22.0,
+        "midi": 69,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 22.0,
+        "voice": "piano"
+      },
+      {
+        "at": 22.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 22.5,
+        "voice": "piano"
+      },
+      {
+        "at": 23.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 23.0,
+        "voice": "piano"
+      },
+      {
+        "at": 23.0,
+        "midi": 68,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 68,
+        "sourceAt": 23.0,
+        "voice": "piano"
+      },
+      {
+        "at": 23.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 23.5,
+        "voice": "piano"
+      },
+      {
+        "at": 24.0,
+        "midi": 40,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 40,
+        "sourceAt": 24.0,
+        "voice": "piano"
+      },
+      {
+        "at": 24.0,
+        "midi": 66,
+        "duration": 0.939583333333335,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 24.0,
+        "voice": "piano"
+      },
+      {
+        "at": 24.5,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 24.5,
+        "voice": "piano"
+      },
+      {
+        "at": 25.0,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 25.0,
+        "voice": "piano"
+      },
+      {
+        "at": 25.0,
+        "midi": 69,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 25.0,
+        "voice": "piano"
+      },
+      {
+        "at": 25.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 25.5,
+        "voice": "piano"
+      },
+      {
+        "at": 26.0,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 26.0,
+        "voice": "piano"
+      },
+      {
+        "at": 26.0,
+        "midi": 73,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 26.0,
+        "voice": "piano"
+      },
+      {
+        "at": 26.5,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 26.5,
+        "voice": "piano"
+      },
+      {
+        "at": 27.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 27.0,
+        "voice": "piano"
+      },
+      {
+        "at": 27.0,
+        "midi": 71,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 27.0,
+        "voice": "piano"
+      },
+      {
+        "at": 27.5,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 27.5,
+        "voice": "piano"
+      },
+      {
+        "at": 27.5,
+        "midi": 68,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 68,
+        "sourceAt": 27.5,
+        "voice": "piano"
+      },
+      {
+        "at": 28.0,
+        "midi": 45,
+        "duration": 1.6999999999999993,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 45,
+        "sourceAt": 28.0,
+        "voice": "piano"
+      },
+      {
+        "at": 28.0,
+        "midi": 69,
+        "duration": 2.819791666666667,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 28.0,
+        "voice": "piano"
+      },
+      {
+        "at": 28.5,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 28.5,
+        "voice": "piano"
+      },
+      {
+        "at": 29.0,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 29.0,
+        "voice": "piano"
+      },
+      {
+        "at": 29.5,
+        "midi": 64,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 29.5,
+        "voice": "piano"
+      },
+      {
+        "at": 30.0,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 30.0,
+        "voice": "piano"
+      },
+      {
+        "at": 30.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 30.5,
+        "voice": "piano"
+      },
+      {
+        "at": 31.0,
+        "midi": 64,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 31.0,
+        "voice": "piano"
+      },
+      {
+        "at": 31.0,
+        "midi": 73,
+        "duration": 0.939583333333335,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 31.0,
+        "voice": "piano"
+      },
+      {
+        "at": 31.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 31.5,
+        "voice": "piano"
+      },
+      {
+        "at": 32.0,
+        "midi": 38,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 38,
+        "sourceAt": 32.0,
+        "voice": "piano"
+      },
+      {
+        "at": 32.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 76,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 32.0,
+        "voice": "piano"
+      },
+      {
+        "at": 32.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 32.5,
+        "voice": "piano"
+      },
+      {
+        "at": 33.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 33.0,
+        "voice": "piano"
+      },
+      {
+        "at": 33.0,
+        "midi": 81,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 33.0,
+        "voice": "piano"
+      },
+      {
+        "at": 33.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 33.5,
+        "voice": "piano"
+      },
+      {
+        "at": 33.5,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 33.5,
+        "voice": "piano"
+      },
+      {
+        "at": 34.0,
+        "midi": 50,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 50,
+        "sourceAt": 34.0,
+        "voice": "piano"
+      },
+      {
+        "at": 34.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 34.0,
+        "voice": "piano"
+      },
+      {
+        "at": 34.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 34.0,
+        "voice": "piano"
+      },
+      {
+        "at": 34.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 34.5,
+        "voice": "piano"
+      },
+      {
+        "at": 35.0,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 35.0,
+        "voice": "piano"
+      },
+      {
+        "at": 35.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 35.0,
+        "voice": "piano"
+      },
+      {
+        "at": 35.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 35.5,
+        "voice": "piano"
+      },
+      {
+        "at": 36.0,
+        "midi": 37,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 37,
+        "sourceAt": 36.0,
+        "voice": "piano"
+      },
+      {
+        "at": 36.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 76,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 36.0,
+        "voice": "piano"
+      },
+      {
+        "at": 36.5,
+        "midi": 52,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 36.5,
+        "voice": "piano"
+      },
+      {
+        "at": 37.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 37.0,
+        "voice": "piano"
+      },
+      {
+        "at": 37.0,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 37.0,
+        "voice": "piano"
+      },
+      {
+        "at": 37.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 37.5,
+        "voice": "piano"
+      },
+      {
+        "at": 37.5,
+        "midi": 81,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 37.5,
+        "voice": "piano"
+      },
+      {
+        "at": 38.0,
+        "midi": 49,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 49,
+        "sourceAt": 38.0,
+        "voice": "piano"
+      },
+      {
+        "at": 38.0,
+        "midi": 52,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 38.0,
+        "voice": "piano"
+      },
+      {
+        "at": 38.0,
+        "midi": 85,
+        "duration": 1.41041666666667,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 85,
+        "sourceAt": 38.0,
+        "voice": "piano"
+      },
+      {
+        "at": 38.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 38.5,
+        "voice": "piano"
+      },
+      {
+        "at": 39.0,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 39.0,
+        "voice": "piano"
+      },
+      {
+        "at": 39.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 39.5,
+        "voice": "piano"
+      },
+      {
+        "at": 39.5,
+        "midi": 83,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 83,
+        "sourceAt": 39.5,
+        "voice": "piano"
+      },
+      {
+        "at": 40.0,
+        "midi": 47,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 47,
+        "sourceAt": 40.0,
+        "voice": "piano"
+      },
+      {
+        "at": 40.0,
+        "midi": 81,
+        "duration": 0.9395833333333314,
+        "velocity": 76,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 40.0,
+        "voice": "piano"
+      },
+      {
+        "at": 40.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 40.5,
+        "voice": "piano"
+      },
+      {
+        "at": 41.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 41.0,
+        "voice": "piano"
+      },
+      {
+        "at": 41.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 41.0,
+        "voice": "piano"
+      },
+      {
+        "at": 41.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 41.5,
+        "voice": "piano"
+      },
+      {
+        "at": 42.0,
+        "midi": 47,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 47,
+        "sourceAt": 42.0,
+        "voice": "piano"
+      },
+      {
+        "at": 42.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 42.0,
+        "voice": "piano"
+      },
+      {
+        "at": 42.0,
+        "midi": 76,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 42.0,
+        "voice": "piano"
+      },
+      {
+        "at": 42.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 42.5,
+        "voice": "piano"
+      },
+      {
+        "at": 42.5,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 42.5,
+        "voice": "piano"
+      },
+      {
+        "at": 43.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 43.0,
+        "voice": "piano"
+      },
+      {
+        "at": 43.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 43.0,
+        "voice": "piano"
+      },
+      {
+        "at": 43.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 43.5,
+        "voice": "piano"
+      },
+      {
+        "at": 44.0,
+        "midi": 43,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 43,
+        "sourceAt": 44.0,
+        "voice": "piano"
+      },
+      {
+        "at": 44.0,
+        "midi": 74,
+        "duration": 1.8802083333333357,
+        "velocity": 76,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 44.0,
+        "voice": "piano"
+      },
+      {
+        "at": 44.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 44.5,
+        "voice": "piano"
+      },
+      {
+        "at": 45.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 45.0,
+        "voice": "piano"
+      },
+      {
+        "at": 45.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 45.5,
+        "voice": "piano"
+      },
+      {
+        "at": 46.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 46.0,
+        "voice": "piano"
+      },
+      {
+        "at": 46.0,
+        "midi": 55,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 46.0,
+        "voice": "piano"
+      },
+      {
+        "at": 46.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 46.0,
+        "voice": "piano"
+      },
+      {
+        "at": 46.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 46.5,
+        "voice": "piano"
+      },
+      {
+        "at": 47.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 47.0,
+        "voice": "piano"
+      },
+      {
+        "at": 47.0,
+        "midi": 69,
+        "duration": 0.9395833333333314,
+        "velocity": 71,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 47.0,
+        "voice": "piano"
+      },
+      {
+        "at": 47.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 47.5,
+        "voice": "piano"
+      },
+      {
+        "at": 48.0,
+        "midi": 40,
+        "duration": 1.7000000000000028,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 40,
+        "sourceAt": 48.0,
+        "voice": "piano"
+      },
+      {
+        "at": 48.0,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 86,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 48.0,
+        "voice": "piano"
+      },
+      {
+        "at": 48.5,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 48.5,
+        "voice": "piano"
+      },
+      {
+        "at": 48.5,
+        "midi": 81,
+        "duration": 0.4697916666666657,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 48.5,
+        "voice": "piano"
+      },
+      {
+        "at": 49.0,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 49.0,
+        "voice": "piano"
+      },
+      {
+        "at": 49.0,
+        "midi": 71,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 49.0,
+        "voice": "piano"
+      },
+      {
+        "at": 49.0,
+        "midi": 83,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 83,
+        "sourceAt": 49.0,
+        "voice": "piano"
+      },
+      {
+        "at": 49.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 49.5,
+        "voice": "piano"
+      },
+      {
+        "at": 50.0,
+        "midi": 52,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 50.0,
+        "voice": "piano"
+      },
+      {
+        "at": 50.0,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 50.0,
+        "voice": "piano"
+      },
+      {
+        "at": 50.0,
+        "midi": 73,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 50.0,
+        "voice": "piano"
+      },
+      {
+        "at": 50.0,
+        "midi": 85,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 85,
+        "sourceAt": 50.0,
+        "voice": "piano"
+      },
+      {
+        "at": 50.5,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 50.5,
+        "voice": "piano"
+      },
+      {
+        "at": 51.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 51.0,
+        "voice": "piano"
+      },
+      {
+        "at": 51.0,
+        "midi": 74,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 51.0,
+        "voice": "piano"
+      },
+      {
+        "at": 51.0,
+        "midi": 86,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 86,
+        "sourceAt": 51.0,
+        "voice": "piano"
+      },
+      {
+        "at": 51.5,
+        "midi": 59,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 51.5,
+        "voice": "piano"
+      },
+      {
+        "at": 52.0,
+        "midi": 42,
+        "duration": 1.7000000000000028,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 42,
+        "sourceAt": 52.0,
+        "voice": "piano"
+      },
+      {
+        "at": 52.0,
+        "midi": 73,
+        "duration": 1.3500000000000014,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 52.0,
+        "voice": "piano"
+      },
+      {
+        "at": 52.0,
+        "midi": 85,
+        "duration": 1.41041666666667,
+        "velocity": 86,
+        "instrument": 0,
+        "sourceMidi": 85,
+        "sourceAt": 52.0,
+        "voice": "piano"
+      },
+      {
+        "at": 52.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 52.5,
+        "voice": "piano"
+      },
+      {
+        "at": 53.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 53.0,
+        "voice": "piano"
+      },
+      {
+        "at": 53.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 53.5,
+        "voice": "piano"
+      },
+      {
+        "at": 53.5,
+        "midi": 81,
+        "duration": 0.4697916666666657,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 53.5,
+        "voice": "piano"
+      },
+      {
+        "at": 54.0,
+        "midi": 54,
+        "duration": 1.0,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 54.0,
+        "voice": "piano"
+      },
+      {
+        "at": 54.0,
+        "midi": 66,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 54.0,
+        "voice": "piano"
+      },
+      {
+        "at": 54.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 54.0,
+        "voice": "piano"
+      },
+      {
+        "at": 54.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 54.5,
+        "voice": "piano"
+      },
+      {
+        "at": 55.0,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 55.0,
+        "voice": "piano"
+      },
+      {
+        "at": 55.0,
+        "midi": 64,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 55.0,
+        "voice": "piano"
+      },
+      {
+        "at": 55.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 55.0,
+        "voice": "piano"
+      },
+      {
+        "at": 55.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 55.5,
+        "voice": "piano"
+      },
+      {
+        "at": 56.0,
+        "midi": 43,
+        "duration": 1.7000000000000028,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 43,
+        "sourceAt": 56.0,
+        "voice": "piano"
+      },
+      {
+        "at": 56.0,
+        "midi": 66,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 56.0,
+        "voice": "piano"
+      },
+      {
+        "at": 56.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 86,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 56.0,
+        "voice": "piano"
+      },
+      {
+        "at": 56.5,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 56.5,
+        "voice": "piano"
+      },
+      {
+        "at": 57.0,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 57.0,
+        "voice": "piano"
+      },
+      {
+        "at": 57.0,
+        "midi": 76,
+        "duration": 0.4697916666666657,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 57.0,
+        "voice": "piano"
+      },
+      {
+        "at": 57.5,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 57.5,
+        "voice": "piano"
+      },
+      {
+        "at": 57.5,
+        "midi": 74,
+        "duration": 0.4697916666666657,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 57.5,
+        "voice": "piano"
+      },
+      {
+        "at": 58.0,
+        "midi": 54,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 58.0,
+        "voice": "piano"
+      },
+      {
+        "at": 58.0,
+        "midi": 55,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 58.0,
+        "voice": "piano"
+      },
+      {
+        "at": 58.0,
+        "midi": 61,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 58.0,
+        "voice": "piano"
+      },
+      {
+        "at": 58.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 58.0,
+        "voice": "piano"
+      },
+      {
+        "at": 58.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 58.5,
+        "voice": "piano"
+      },
+      {
+        "at": 59.0,
+        "midi": 59,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 59,
+        "sourceAt": 59.0,
+        "voice": "piano"
+      },
+      {
+        "at": 59.0,
+        "midi": 62,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 59.0,
+        "voice": "piano"
+      },
+      {
+        "at": 59.0,
+        "midi": 71,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 59.0,
+        "voice": "piano"
+      },
+      {
+        "at": 59.5,
+        "midi": 57,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 59.5,
+        "voice": "piano"
+      },
+      {
+        "at": 60.0,
+        "midi": 45,
+        "duration": 1.7000000000000028,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 45,
+        "sourceAt": 60.0,
+        "voice": "piano"
+      },
+      {
+        "at": 60.0,
+        "midi": 61,
+        "duration": 1.6499999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 60.0,
+        "voice": "piano"
+      },
+      {
+        "at": 60.0,
+        "midi": 73,
+        "duration": 2.819791666666667,
+        "velocity": 86,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 60.0,
+        "voice": "piano"
+      },
+      {
+        "at": 60.5,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 60.5,
+        "voice": "piano"
+      },
+      {
+        "at": 61.0,
+        "midi": 61,
+        "duration": 1.7000000000000028,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 61.0,
+        "voice": "piano"
+      },
+      {
+        "at": 61.5,
+        "midi": 64,
+        "duration": 0.6499999999999986,
+        "velocity": 47,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 61.5,
+        "voice": "piano"
+      },
+      {
+        "at": 62.0,
+        "midi": 55,
+        "duration": 0.6499999999999986,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 62.0,
+        "voice": "piano"
+      },
+      {
+        "at": 62.0,
+        "midi": 57,
+        "duration": 1.0,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 62.0,
+        "voice": "piano"
+      },
+      {
+        "at": 62.5,
+        "midi": 61,
+        "duration": 0.6499999999999986,
+        "velocity": 53,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 62.5,
+        "voice": "piano"
+      },
+      {
+        "at": 63.0,
+        "midi": 64,
+        "duration": 0.8999999999999986,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 63.0,
+        "voice": "piano"
+      },
+      {
+        "at": 63.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 81,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 63.0,
+        "voice": "piano"
+      },
+      {
+        "at": 63.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 50,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 63.5,
+        "voice": "piano"
+      },
+      {
+        "at": 64.0,
+        "midi": 38,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 38,
+        "sourceAt": 64.0,
+        "voice": "piano"
+      },
+      {
+        "at": 64.0,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 64.0,
+        "voice": "piano"
+      },
+      {
+        "at": 64.5,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 64.5,
+        "voice": "piano"
+      },
+      {
+        "at": 64.5,
+        "midi": 76,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 64.5,
+        "voice": "piano"
+      },
+      {
+        "at": 65.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 65.0,
+        "voice": "piano"
+      },
+      {
+        "at": 65.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 65.0,
+        "voice": "piano"
+      },
+      {
+        "at": 65.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 65.5,
+        "voice": "piano"
+      },
+      {
+        "at": 66.0,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 66.0,
+        "voice": "piano"
+      },
+      {
+        "at": 66.0,
+        "midi": 69,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 66.0,
+        "voice": "piano"
+      },
+      {
+        "at": 66.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 66.5,
+        "voice": "piano"
+      },
+      {
+        "at": 67.0,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 67.0,
+        "voice": "piano"
+      },
+      {
+        "at": 67.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 67.0,
+        "voice": "piano"
+      },
+      {
+        "at": 67.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 67.5,
+        "voice": "piano"
+      },
+      {
+        "at": 68.0,
+        "midi": 37,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 37,
+        "sourceAt": 68.0,
+        "voice": "piano"
+      },
+      {
+        "at": 68.0,
+        "midi": 76,
+        "duration": 1.4104166666666629,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 68.0,
+        "voice": "piano"
+      },
+      {
+        "at": 68.5,
+        "midi": 52,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 68.5,
+        "voice": "piano"
+      },
+      {
+        "at": 69.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 69.0,
+        "voice": "piano"
+      },
+      {
+        "at": 69.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 69.5,
+        "voice": "piano"
+      },
+      {
+        "at": 69.5,
+        "midi": 78,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 69.5,
+        "voice": "piano"
+      },
+      {
+        "at": 70.0,
+        "midi": 52,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 70.0,
+        "voice": "piano"
+      },
+      {
+        "at": 70.0,
+        "midi": 81,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 81,
+        "sourceAt": 70.0,
+        "voice": "piano"
+      },
+      {
+        "at": 70.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 70.5,
+        "voice": "piano"
+      },
+      {
+        "at": 71.0,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 71.0,
+        "voice": "piano"
+      },
+      {
+        "at": 71.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 71.0,
+        "voice": "piano"
+      },
+      {
+        "at": 71.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 71.5,
+        "voice": "piano"
+      },
+      {
+        "at": 72.0,
+        "midi": 47,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 47,
+        "sourceAt": 72.0,
+        "voice": "piano"
+      },
+      {
+        "at": 72.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 72.0,
+        "voice": "piano"
+      },
+      {
+        "at": 72.5,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 72.5,
+        "voice": "piano"
+      },
+      {
+        "at": 73.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 73.0,
+        "voice": "piano"
+      },
+      {
+        "at": 73.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 73.0,
+        "voice": "piano"
+      },
+      {
+        "at": 73.5,
+        "midi": 62,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 73.5,
+        "voice": "piano"
+      },
+      {
+        "at": 74.0,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 74.0,
+        "voice": "piano"
+      },
+      {
+        "at": 74.0,
+        "midi": 71,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 74.0,
+        "voice": "piano"
+      },
+      {
+        "at": 74.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 74.5,
+        "voice": "piano"
+      },
+      {
+        "at": 74.5,
+        "midi": 73,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 74.5,
+        "voice": "piano"
+      },
+      {
+        "at": 75.0,
+        "midi": 62,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 75.0,
+        "voice": "piano"
+      },
+      {
+        "at": 75.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 75.0,
+        "voice": "piano"
+      },
+      {
+        "at": 75.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 75.5,
+        "voice": "piano"
+      },
+      {
+        "at": 76.0,
+        "midi": 42,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 42,
+        "sourceAt": 76.0,
+        "voice": "piano"
+      },
+      {
+        "at": 76.0,
+        "midi": 73,
+        "duration": 1.8802083333333286,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 76.0,
+        "voice": "piano"
+      },
+      {
+        "at": 76.5,
+        "midi": 52,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 76.5,
+        "voice": "piano"
+      },
+      {
+        "at": 77.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 77.0,
+        "voice": "piano"
+      },
+      {
+        "at": 77.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 77.5,
+        "voice": "piano"
+      },
+      {
+        "at": 78.0,
+        "midi": 52,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 52,
+        "sourceAt": 78.0,
+        "voice": "piano"
+      },
+      {
+        "at": 78.0,
+        "midi": 69,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 78.0,
+        "voice": "piano"
+      },
+      {
+        "at": 78.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 78.5,
+        "voice": "piano"
+      },
+      {
+        "at": 79.0,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 79.0,
+        "voice": "piano"
+      },
+      {
+        "at": 79.0,
+        "midi": 66,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 79.0,
+        "voice": "piano"
+      },
+      {
+        "at": 79.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 79.5,
+        "voice": "piano"
+      },
+      {
+        "at": 80.0,
+        "midi": 43,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 43,
+        "sourceAt": 80.0,
+        "voice": "piano"
+      },
+      {
+        "at": 80.0,
+        "midi": 71,
+        "duration": 0.9395833333333314,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 80.0,
+        "voice": "piano"
+      },
+      {
+        "at": 80.5,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 80.5,
+        "voice": "piano"
+      },
+      {
+        "at": 81.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 81.0,
+        "voice": "piano"
+      },
+      {
+        "at": 81.0,
+        "midi": 74,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 81.0,
+        "voice": "piano"
+      },
+      {
+        "at": 81.5,
+        "midi": 62,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 81.5,
+        "voice": "piano"
+      },
+      {
+        "at": 82.0,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 82.0,
+        "voice": "piano"
+      },
+      {
+        "at": 82.0,
+        "midi": 78,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 78,
+        "sourceAt": 82.0,
+        "voice": "piano"
+      },
+      {
+        "at": 82.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 82.5,
+        "voice": "piano"
+      },
+      {
+        "at": 83.0,
+        "midi": 62,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 62,
+        "sourceAt": 83.0,
+        "voice": "piano"
+      },
+      {
+        "at": 83.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 83.0,
+        "voice": "piano"
+      },
+      {
+        "at": 83.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 83.5,
+        "voice": "piano"
+      },
+      {
+        "at": 84.0,
+        "midi": 45,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 45,
+        "sourceAt": 84.0,
+        "voice": "piano"
+      },
+      {
+        "at": 84.0,
+        "midi": 73,
+        "duration": 1.4104166666666629,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 84.0,
+        "voice": "piano"
+      },
+      {
+        "at": 84.5,
+        "midi": 55,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 84.5,
+        "voice": "piano"
+      },
+      {
+        "at": 85.0,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 85.0,
+        "voice": "piano"
+      },
+      {
+        "at": 85.5,
+        "midi": 64,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 85.5,
+        "voice": "piano"
+      },
+      {
+        "at": 85.5,
+        "midi": 71,
+        "duration": 0.4697916666666657,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 71,
+        "sourceAt": 85.5,
+        "voice": "piano"
+      },
+      {
+        "at": 86.0,
+        "midi": 55,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 55,
+        "sourceAt": 86.0,
+        "voice": "piano"
+      },
+      {
+        "at": 86.0,
+        "midi": 69,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 86.0,
+        "voice": "piano"
+      },
+      {
+        "at": 86.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 86.5,
+        "voice": "piano"
+      },
+      {
+        "at": 87.0,
+        "midi": 64,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 64,
+        "sourceAt": 87.0,
+        "voice": "piano"
+      },
+      {
+        "at": 87.0,
+        "midi": 68,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 68,
+        "sourceAt": 87.0,
+        "voice": "piano"
+      },
+      {
+        "at": 87.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 87.5,
+        "voice": "piano"
+      },
+      {
+        "at": 88.0,
+        "midi": 38,
+        "duration": 1.7000000000000028,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 38,
+        "sourceAt": 88.0,
+        "voice": "piano"
+      },
+      {
+        "at": 88.0,
+        "midi": 66,
+        "duration": 0.9395833333333314,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 66,
+        "sourceAt": 88.0,
+        "voice": "piano"
+      },
+      {
+        "at": 88.5,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 88.5,
+        "voice": "piano"
+      },
+      {
+        "at": 89.0,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 89.0,
+        "voice": "piano"
+      },
+      {
+        "at": 89.0,
+        "midi": 69,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 69,
+        "sourceAt": 89.0,
+        "voice": "piano"
+      },
+      {
+        "at": 89.5,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 89.5,
+        "voice": "piano"
+      },
+      {
+        "at": 90.0,
+        "midi": 54,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 90.0,
+        "voice": "piano"
+      },
+      {
+        "at": 90.0,
+        "midi": 73,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 73,
+        "sourceAt": 90.0,
+        "voice": "piano"
+      },
+      {
+        "at": 90.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 48,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 90.5,
+        "voice": "piano"
+      },
+      {
+        "at": 91.0,
+        "midi": 61,
+        "duration": 0.6500000000000057,
+        "velocity": 42,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 91.0,
+        "voice": "piano"
+      },
+      {
+        "at": 91.0,
+        "midi": 76,
+        "duration": 0.9395833333333314,
+        "velocity": 63,
+        "instrument": 0,
+        "sourceMidi": 76,
+        "sourceAt": 91.0,
+        "voice": "piano"
+      },
+      {
+        "at": 91.5,
+        "midi": 57,
+        "duration": 0.6500000000000057,
+        "velocity": 45,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 91.5,
+        "voice": "piano"
+      },
+      {
+        "at": 92.0,
+        "midi": 38,
+        "duration": 4.0,
+        "velocity": 43,
+        "instrument": 0,
+        "sourceMidi": 38,
+        "sourceAt": 92.0,
+        "voice": "piano"
+      },
+      {
+        "at": 92.0,
+        "midi": 54,
+        "duration": 4.0,
+        "velocity": 43,
+        "instrument": 0,
+        "sourceMidi": 54,
+        "sourceAt": 92.0,
+        "voice": "piano"
+      },
+      {
+        "at": 92.0,
+        "midi": 57,
+        "duration": 4.0,
+        "velocity": 43,
+        "instrument": 0,
+        "sourceMidi": 57,
+        "sourceAt": 92.0,
+        "voice": "piano"
+      },
+      {
+        "at": 92.0,
+        "midi": 61,
+        "duration": 4.0,
+        "velocity": 43,
+        "instrument": 0,
+        "sourceMidi": 61,
+        "sourceAt": 92.0,
+        "voice": "piano"
+      },
+      {
+        "at": 92.0,
+        "midi": 74,
+        "duration": 3.7604166666666714,
+        "velocity": 68,
+        "instrument": 0,
+        "sourceMidi": 74,
+        "sourceAt": 92.0,
+        "voice": "piano"
+      }
+    ],
+    "bpm": 77.75021964437049,
+    "tempo": [
+      {
+        "beat": 0.0,
+        "bpm": 77.75021964437049,
+        "curve": "step"
+      },
+      {
+        "beat": 28.0,
+        "bpm": 70.58906575371475,
+        "curve": "step"
+      },
+      {
+        "beat": 32.0,
+        "bpm": 78.77323810524105,
+        "curve": "step"
+      },
+      {
+        "beat": 48.0,
+        "bpm": 83.88839487945238,
+        "curve": "step"
+      },
+      {
+        "beat": 60.0,
+        "bpm": 73.65813296275108,
+        "curve": "step"
+      },
+      {
+        "beat": 64.0,
+        "bpm": 76.72722576091029,
+        "curve": "step"
+      },
+      {
+        "beat": 84.0,
+        "bpm": 69.56602395390091,
+        "curve": "step"
+      },
+      {
+        "beat": 88.0,
+        "bpm": 66.49687797157924,
+        "curve": "step"
+      },
+      {
+        "beat": 92.0,
+        "bpm": 56.26659864660075,
+        "curve": "step"
+      }
+    ],
+    "tempoDefault": "step",
+    "breaths": [],
+    "endBeat": 96.0,
+    "startBeat": 0.0,
+    "source": {
+      "url": "",
+      "author": "Codex · 为 Yuzu 原创",
+      "description": "24小节原创钢琴独奏；主题、展开、回归，默认95%约1分20秒",
+      "downloaded": "2026-10-16",
+      "original": true
+    },
+    "edition": "原创谱",
+    "arrangement": "24小节原创钢琴独奏；主题、展开、回归，默认95%约1分20秒",
+    "melodyAvailable": false,
+    "sections": [
+      {
+        "beat": 0,
+        "name": "灯下 · 主题",
+        "direction": "右手唱出旋律，左手分解和弦轻轻流动。"
+      },
+      {
+        "beat": 32,
+        "name": "微光 · 变奏",
+        "direction": "旋律抬高，和声展开。"
+      },
+      {
+        "beat": 48,
+        "name": "远处 · 展开",
+        "direction": "八度呼应与较饱满的左手。"
+      },
+      {
+        "beat": 64,
+        "name": "归窗 · 再现",
+        "direction": "主题回归，逐渐安静。"
+      },
+      {
+        "beat": 88,
+        "name": "落灯 · 尾声",
+        "direction": "渐慢落回D大调，保留最后的余韵。"
+      }
+    ],
+    "editStats": {
+      "source_notes": 304,
+      "imported_notes": 302,
+      "outside_keyboard_folded": 0,
+      "exact_duplicates_merged": 2,
+      "in_range_transposed": 0,
+      "onsets_moved": 0,
+      "accompaniment_dropped": 0,
+      "volume_marks": 0,
+      "source_range": [
+        37,
+        86
+      ]
+    },
+    "soloFullLength": true
+  },
+  {
+    "id": "four-note-demo",
+    "title": "四音测试句",
+    "subtitle": "四个音符，用于检查钢琴发声",
+    "score": [
+      {
+        "at": 0,
+        "duration": 0.8,
+        "midi": 60,
+        "velocity": 68,
+        "voice": "melody"
+      },
+      {
+        "at": 1,
+        "duration": 0.8,
+        "midi": 64,
+        "velocity": 72,
+        "voice": "melody"
+      },
+      {
+        "at": 2,
+        "duration": 0.8,
+        "midi": 67,
+        "velocity": 78,
+        "voice": "melody"
+      },
+      {
+        "at": 3,
+        "duration": 1.5,
+        "midi": 72,
+        "velocity": 72,
+        "voice": "melody"
+      }
+    ],
+    "bpm": 100,
+    "tempo": [
+      {
+        "beat": 0,
+        "bpm": 100,
+        "curve": "step"
+      }
+    ],
+    "tempoDefault": "step",
+    "startBeat": 0,
+    "endBeat": 4.5,
+    "breaths": [],
+    "sections": [
+      {
+        "beat": 0,
+        "name": "从曲谱开头",
+        "direction": "按导入曲谱演奏。"
+      }
+    ],
+    "source": {
+      "author": "GPT 钢琴演奏 · 原创示例",
+      "original": true
+    },
+    "edition": "原创谱",
+    "arrangement": "保留文件中的音高、起音、时值和力度；不自动补写伴奏。",
+    "listSubtitle": "本地导入 · 完整声部",
+    "melodyAvailable": true
+  }
+]
