@@ -24,8 +24,8 @@ class RealClock:
             stop.wait(min(.025, left))
 
 
-def perform(plan, delay, make_output, stop, emit, interrupted=lambda: False, clock=None, resume=False, **options):
-    if isinstance(delay, bool) or not isinstance(delay, int) or not 2 <= delay <= 15:
+def perform(plan, delay, make_output, stop, emit, interrupted=lambda: False, clock=None, resume=False, immediate=False, **options):
+    if not immediate and (isinstance(delay, bool) or not isinstance(delay, int) or not 2 <= delay <= 15):
         raise ValueError("开始前等待时间必须是 2～15 秒的整数。")
     clock = clock or RealClock()
     output = None
@@ -35,23 +35,24 @@ def perform(plan, delay, make_output, stop, emit, interrupted=lambda: False, clo
         emit("preparing", None)
         output = make_output()
         output.prepare(plan, **options)
-        if not resume:
+        if not resume and not immediate:
             countdown_start = clock.now()
             for count in range(delay, 0, -1):
                 emit("countdown", count)
                 clock.wait_until(countdown_start + delay - count + 1, stop, interrupted, output.check)
-        emit("switching", None)
+        if not immediate:
+            emit("switching", None)
         output.start()
-        if not resume:
+        if not resume and not immediate:
             emit("manual_setup", MANUAL_SETUP_SECONDS)
             clock.wait_until(clock.now() + MANUAL_SETUP_SECONDS, stop, interrupted, output.check)
-        start = clock.now() + LEAD_IN
+        start = clock.now() + (0.04 if immediate else LEAD_IN)
         clock.wait_until(start, stop, interrupted, output.check)
         emit("started", start)
         controls=[]
         if options.get('pedal'):
             for down,up in pedal_intervals(plan):
-                controls.extend(((down+.025,True),(up,False)))
+                controls.extend(((down+.015,True),(up,False)))
         controls.sort()
         control_index=0
         pending=[]; serial=0; index=0

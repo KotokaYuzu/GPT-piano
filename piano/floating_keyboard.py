@@ -113,7 +113,7 @@ class BITMAPINFO(C.Structure):
 
 class LayeredSurface:
     """Explicit pointer signatures matter on 64-bit Python/Windows."""
-    def __init__(self, dispatch):
+    def __init__(self, dispatch, title="✨ 悬浮键盘"):
         self.user = C.WinDLL("user32", use_last_error=True)
         self.gdi = C.WinDLL("gdi32", use_last_error=True)
         self.kernel = C.WinDLL("kernel32", use_last_error=True)
@@ -158,17 +158,15 @@ class LayeredSurface:
         if not self.user.RegisterClassW(C.byref(self.cls)):
             raise C.WinError(C.get_last_error())
         # WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_TOPMOST
-        self.hwnd = self.user.CreateWindowExW(0x08080088, self.class_name, "GPT 悬浮键盘", 0x80000000,
+        self.hwnd = self.user.CreateWindowExW(0x08080088, self.class_name, title, 0x80000000,
                                               0, 0, 1, 1, None, None, self.instance, None)
         if not self.hwnd:
             self.user.UnregisterClassW(self.class_name, self.instance)
             raise C.WinError(C.get_last_error())
 
     def present(self, image, x, y):
-        from PIL import Image, ImageChops
-        r, g, b, a = image.split()
-        premultiplied = Image.merge("RGBA", (ImageChops.multiply(r, a), ImageChops.multiply(g, a), ImageChops.multiply(b, a), a))
-        pixels = premultiplied.tobytes("raw", "BGRA")
+        # UpdateLayeredWindow expects premultiplied BGRA. Keep the conversion in Pillow's C code.
+        pixels = image.convert("RGBa").tobytes("raw", "BGRa")
         screen = self.user.GetDC(None)
         dc, bitmap, old = None, None, None
         try:

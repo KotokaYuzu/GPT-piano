@@ -41,20 +41,46 @@ def reset_midi():
 
 def pedal_intervals(plan):
     """Generated repedalling for optional sustain, never treated as source data."""
-    intervals = [(a.seconds, a.seconds+max(t.duration for t in a.tones)) for a in plan.attacks]
-    last, bass, segments = -10., None, []
-    for attack in plan.attacks:
-        low = min(t.midi for t in attack.tones) % 12
-        if attack.seconds-last >= .45 and (low != bass or attack.seconds-last >= 1.2):
-            if segments:
-                segments[-1][1] = min(segments[-1][1], attack.seconds)
-            tail = max(b for a,b in intervals if a <= attack.seconds)
-            for a,b in intervals:
-                if a > tail+.08: break
-                if a >= attack.seconds: tail = max(tail,b)
-            segments.append([attack.seconds, min(tail,attack.seconds+1.2)])
-            last, bass = attack.seconds, low
-    return [(start,end) for start,end in segments if end > start+.025]
+    attacks = plan.attacks
+    if not attacks:
+        return []
+    intervals = [(a.seconds, a.seconds + max(t.duration for t in a.tones)) for a in attacks]
+    rest_threshold = 0.85
+    max_hold = 2.8
+    repedal_min = 0.65
+    repedal_max = 2.35
+    last, bass_pc, bass_midi, segments = -10.0, None, 127, []
+
+    for idx, attack in enumerate(attacks):
+        t = attack.seconds
+        low_midi = min(tone.midi for tone in attack.tones)
+        low_pc = low_midi % 12
+        pedal_up = (not segments) or (t >= segments[-1][1] - 1e-6)
+        elapsed = t - last
+        # Repedal on genuine harmonic bass root changes, not upward arpeggio notes of the same chord.
+        new_bass_root = low_midi <= 52 and low_pc != bass_pc and low_midi <= bass_midi + 5
+        bass_drop = low_midi <= 64 and low_pc != bass_pc and low_midi < bass_midi - 1
+        should_repedal = pedal_up or (elapsed >= repedal_min and (new_bass_root or bass_drop)) or (elapsed >= repedal_max)
+        if not should_repedal:
+            continue
+
+        if segments and segments[-1][1] > t:
+            segments[-1][1] = t
+
+        # Extend sustain across normal rhythmic beats (including brief bass/black-key pickups),
+        # while still releasing cleanly at true musical rests (>= rest_threshold).
+        tail = max(end for start, end in intervals[:idx + 1])
+        for next_start, next_end in intervals[idx + 1:]:
+            if next_start - tail >= rest_threshold:
+                break
+            tail = max(tail, next_end)
+            if tail >= t + max_hold:
+                break
+
+        segments.append([t, min(tail, t + max_hold)])
+        last, bass_pc, bass_midi = t, low_pc, low_midi
+
+    return [(start, end) for start, end in segments if end > start + .025]
 
 
 def performance_events(plan, velocity=100, volume=100, transpose=0, pedal=False):

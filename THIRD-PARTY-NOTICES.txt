@@ -1,0 +1,33 @@
+Starry Piano · Third-Party Notices & Attributions
+
+本项目自身代码采用 MIT License（见 LICENSE）。以下列出随包或运行依赖的第三方开源组件与资源：
+
+1. MeltySynth (MIT License)
+   - SoundFont 2 synthesizer for .NET
+   - https://github.com/sinshu/meltysynth
+
+2. NAudio / NAudio.Wasapi (MIT License)
+   - Audio playback and WASAPI loopback capture for .NET
+   - https://github.com/naudio/NAudio
+
+3. Microsoft Edge WebView2 SDK (Microsoft Software License)
+   - Embedded web rendering control on Windows
+   - https://developer.microsoft.com/en-us/microsoft-edge/webview2/
+
+4. Salamander Grand Piano / SalC5Light.sf2 (CC-BY 3.0)
+   - Original piano samples by Alexander Holm (CC-BY 3.0)
+   - https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#SalamanderGrandPiano
+   - Lightweight SF2 packaging ("SalC5Light") by Ziya Mete Demircan
+   - https://musescore.org/en/node/240261
+   - Note: The packaged SalC5Light.sf2 header carries a "Free - nonCommercial" tag.
+     For commercial redistribution, replace desktop/soundfont/SalC5Light.sf2 with your own licensed SoundFont.
+
+5. Python Runtime & Libraries
+   - CPython / Tcl/Tk (PSF License): https://www.python.org/
+   - Pillow (HPND / MIT-CMU License): https://github.com/python-pillow/Pillow
+   - Mido (MIT License): https://github.com/mido/mido
+   - PyInstaller (GPLv2 with Bootloader Exception): https://github.com/pyinstaller/pyinstaller
+
+6. Optional External Interoperability
+   - FreePiano (optional user-installed external software, not bundled):
+     https://sourceforge.net/projects/freepiano/

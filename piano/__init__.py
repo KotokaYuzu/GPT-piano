@@ -1,1 +1,1 @@
-"""GPT piano: complete solo scores and FreePiano native playback."""
+"""Starry Piano: piano score engine, sheet generator, and playback transport."""

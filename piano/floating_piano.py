@@ -25,6 +25,7 @@ NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
 BASE_WIDTH = 1500
 RATIO = 262 / 1800                       # 高宽比，来自设计样板
 OUTLINE_W, OUTLINE_B = 205, 235          # 白键 / 黑键描边亮度
+FRAME_INTERVAL = 1 / 60
 LINE_W, KEY_LINE_W = 1.2, 2.0            # 分隔线 / 黑键描边粗细
 
 
@@ -46,6 +47,7 @@ class FloatingPiano:
         self.gesture = None
         self.dirty = True
         self._timer = self._save_timer = None
+        self._next_frame = None
         self._fonts = {}
         self.hits, self.sliders = {}, {}
         self.last_inside = 0
@@ -60,8 +62,9 @@ class FloatingPiano:
         self.y = int(self.settings["y"] if saved else bottom - self.height - 60)
         self._clamp_position()
         self.x, self.y = recover_position(self.x, self.y, self.width, self.height, self.work_areas)
-        self.surface = LayeredSurface(self._dispatch)
-        self.effects = LayeredSurface(self._effects_dispatch)
+        self.surface = LayeredSurface(self._dispatch, "✨ 悬浮钢琴")
+        self.effects = LayeredSurface(self._effects_dispatch, "✨ 悬浮钢琴光轨")
+        self._empty_effects = self.Image.new("RGBA", (1, 1))
         self.effects.user.GetWindowLongW.argtypes = [W.HWND, C.c_int]
         self.effects.user.GetWindowLongW.restype = C.c_long
         self.effects.user.SetWindowLongW.argtypes = [W.HWND, C.c_int, C.c_long]
@@ -140,6 +143,9 @@ class FloatingPiano:
 
     def _paint_effects(self, now):
         from PIL import ImageChops
+        if not self.trails:
+            self.effects.present(self._empty_effects, self.x, self.y)
+            return
         whites, blacks, unit, _, top, key_h, _ = self._keys()
         height = round(key_h * 3)
         image = self.Image.new("RGBA", (self.width, height), (0, 0, 0, 0))
@@ -190,15 +196,23 @@ class FloatingPiano:
                         alpha = round(225 * (1-age/life))
                         draw.ellipse((px-radius, py-radius, px+radius, py+radius), fill=(255, 236, 242, alpha))
         self.trails = surviving
+        bounds = image.getbbox()
+        if bounds is None:
+            self.effects.present(self._empty_effects, self.x, self.y)
+            return
+        left, upper, right, lower = bounds
+        image = image.crop(bounds)
         fade_height = max(1, round(height * .3))
-        style = (self.width, height, fade_height)
-        if getattr(self, "_fade_style", None) != style:
-            mask = self.Image.new("L", (self.width, height), 255)
-            gradient = self.Image.linear_gradient("L").resize((1, fade_height))
-            mask.paste(gradient.resize((self.width, fade_height)), (0, 0))
-            self._fade_mask, self._fade_style = mask, style
-        image.putalpha(ImageChops.multiply(image.getchannel("A"), self._fade_mask))
-        self.effects.present(image, self.x, self.y - height + round(top))
+        if upper < fade_height:
+            if getattr(self, "_fade_height", None) != fade_height:
+                gradient = self.Image.linear_gradient("L").resize((1, fade_height))
+                self._fade_gradient, self._fade_height = gradient, fade_height
+            rows = min(fade_height, lower) - upper
+            gradient = self._fade_gradient.crop((0, upper, 1, upper + rows))
+            band = image.crop((0, 0, image.width, rows))
+            band.putalpha(ImageChops.multiply(band.getchannel("A"), gradient.resize((image.width, rows))))
+            image.paste(band, (0, 0))
+        self.effects.present(image, self.x + left, self.y - height + round(top) + upper)
 
     def _glow_sprite(self, key_width, black):
         width = max(2, round(key_width - 2))
@@ -301,6 +315,13 @@ class FloatingPiano:
         if show_chrome:
             self.hits, self.sliders = {}, {}
         whites, blacks, unit, left, top, key_h, margin = self._keys()
+        if crop:
+            # Only keys near this tile can contribute to its pixels or Lanczos edge.
+            left_edge, right_edge = crop[0] - 4, crop[2] + 4
+            whites = {midi: key for midi, key in whites.items()
+                      if key[0] - unit <= right_edge and key[0] + key[1] >= left_edge}
+            blacks = {midi: key for midi, key in blacks.items()
+                      if key[0] - unit <= right_edge and key[0] + key[1] >= left_edge}
         inner = self.width - 2 * margin
         radius = max(2, unit * .08)
 
@@ -309,11 +330,9 @@ class FloatingPiano:
                                    fill=fill, outline=outline, width=max(1, round(width * S)))
 
         if not only_chrome:
-            self._key_boxes = {}
-            for midi, (x, w) in whites.items():
-                self._key_boxes[midi] = (x, top, x + w, top + key_h)
-            for midi, (x, w, h) in blacks.items():
-                self._key_boxes[midi] = (x, top, x + w, top + h)
+            if not crop:
+                self._key_boxes = {midi: (x, top, x + w, top + key_h) for midi, (x, w) in whites.items()}
+                self._key_boxes.update({midi: (x, top, x + w, top + h) for midi, (x, w, h) in blacks.items()})
 
             stroke = self.settings["stroke"]
             # faint backing keeps white outlines readable on bright apps
@@ -346,7 +365,7 @@ class FloatingPiano:
                 divider = x + w
                 if divider > left + inner - .5:
                     continue
-                covered = (midi + 1) % 12 in BLACK_PITCH and midi + 1 <= HIGH
+                covered = midi + 1 in blacks
                 y_start = top + blacks[midi + 1][2] + 1.2 if covered else top
                 draw.line((round(divider * S), round(y_start * S), round(divider * S), round((top + key_h) * S)),
                           fill=(255, 255, 255, OUTLINE_W), width=max(1, round(stroke * .85 * S)))
@@ -474,6 +493,7 @@ class FloatingPiano:
             self.root.after_cancel(self._timer)
             self._timer = None
         self.visible, self.panel, self.gesture = False, False, None
+        self._next_frame = None
         self.trails.clear()
         self.surface.user.ReleaseCapture()
         self.surface.user.ShowWindow(self.surface.hwnd, 0)
@@ -524,8 +544,17 @@ class FloatingPiano:
         if self.trails or getattr(self, "_effects_were_active", False) or self.gesture:
             self._paint_effects(now)
         self._effects_were_active = bool(self.trails)
-        elapsed = (time.monotonic() - now) * 1000
-        delay = 12 if self.gesture else max(1, round(33 - elapsed)) if self.trails else 20
+        if self.trails or self.gesture:
+            # Schedule against a deadline to avoid accumulating paint/pump delays.
+            finished = time.monotonic()
+            deadline = (self._next_frame if self._next_frame is not None else now) + FRAME_INTERVAL
+            if deadline <= finished:
+                deadline += (math.floor((finished - deadline) / FRAME_INTERVAL) + 1) * FRAME_INTERVAL
+            self._next_frame = deadline
+            delay = max(1, round((deadline - finished) * 1000))
+        else:
+            self._next_frame = None
+            delay = 20
         self._timer = self.root.after(delay, self._tick)
 
     def _inside(self, x, y, box):

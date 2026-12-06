@@ -3,7 +3,55 @@ import unittest
 
 from piano.music import Attack, Plan, Tone, seek_plan, diagnostic_plan
 from piano.player import perform
-from test_piano import FakeClock, FakeOutput
+
+
+class FakeClock:
+    def __init__(self):
+        self.t = 0.0
+
+    def now(self):
+        return self.t
+
+    def sleep(self, seconds):
+        self.t += max(0.0, seconds)
+
+    def wait_until(self, target, stop, interrupted, check):
+        if stop.is_set() or interrupted():
+            from piano.windows import Cancelled
+            raise Cancelled()
+        check()
+        if target > self.t:
+            self.t = target
+
+
+class FakeOutput:
+    def __init__(self, clock):
+        self.clock = clock
+        self.started = False
+        self.closed = False
+        self.serial = 0
+
+    def prepare(self, plan, **options):
+        pass
+
+    def start(self):
+        self.started = True
+
+    def check(self):
+        pass
+
+    def on(self, midi, velocity):
+        self.serial += 1
+        return self.serial
+
+    def off(self, midi, generation):
+        pass
+
+    def pedal(self, down):
+        pass
+
+    def close(self):
+        self.closed = True
 
 
 class SeekPlanTests(unittest.TestCase):

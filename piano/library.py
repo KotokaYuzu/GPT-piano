@@ -174,6 +174,7 @@ class LocalLibrary:
     def __init__(self, directory: Path):
         self.directory = Path(directory)
         self.index = self.directory / "library.json"
+        self.removed_index = self.directory / "removed.json"
 
     def load(self):
         if not self.index.exists():
@@ -191,8 +192,33 @@ class LocalLibrary:
             songs.append(song)
         return songs
 
+    def load_removed(self):
+        if not self.removed_index.exists():
+            return []
+        try:
+            raw = json.loads(self.removed_index.read_text(encoding="utf-8-sig"))
+            return raw if isinstance(raw, list) else []
+        except (OSError, ValueError):
+            return []
+
+    def list_removed(self):
+        items = []
+        for entry in self.load_removed():
+            orig = entry.get("originalPath") or ""
+            can_restore = bool(orig and Path(orig).is_file())
+            items.append({
+                "id": entry.get("id", ""),
+                "title": entry.get("title", "已移除曲目"),
+                "filename": entry.get("filename", ""),
+                "originalPath": orig,
+                "removedAt": entry.get("removedAt", ""),
+                "canRestore": can_restore,
+            })
+        return items
+
     def import_file(self, path):
         path = Path(path)
+        resolved = path.resolve()
         if path.suffix.lower() not in (".json", ".mid", ".midi"):
             raise ValueError("请选择 .mid、.midi 或 .json 曲谱；PDF、图片和音频不能直接弹奏。")
         if path.stat().st_size > MAX_FILE_BYTES:
@@ -219,7 +245,56 @@ class LocalLibrary:
         for index, song in enumerate(songs):
             song["id"] = f"local-{digest[:20]}-{index}"
             song["importInfo"] = dict(sha256=digest, filename=path.name,
+                                       originalPath=str(resolved),
                                        importedAt=datetime.now().astimezone().isoformat(timespec="seconds"))
             song["source"]["localFile"] = str(destination.relative_to(self.directory))
         atomic_json(self.index, existing + songs)
+        # Clear any matching removed history entry for this file path / sha256.
+        removed = self.load_removed()
+        kept_removed = [r for r in removed if r.get("sha256") != digest and r.get("originalPath") != str(resolved)]
+        if len(kept_removed) != len(removed):
+            atomic_json(self.removed_index, kept_removed)
         return copy.deepcopy(songs), warnings
+
+    def remove_song(self, song_id: str, fallback_root: Path | None = None) -> dict:
+        """Remove an imported song entry from library.json without deleting any files on disk."""
+        existing = self.load()
+        target = next((s for s in existing if s["id"] == song_id), None)
+        if target is None:
+            raise ValueError("仅支持移除通过「添加文件」手动导入的曲目。")
+        remaining = [s for s in existing if s["id"] != song_id]
+        atomic_json(self.index, remaining)
+        info = target.get("importInfo") or {}
+        orig_path = info.get("originalPath") or ""
+        if not orig_path and fallback_root and info.get("filename"):
+            candidate = Path(fallback_root) / info["filename"]
+            if candidate.is_file():
+                orig_path = str(candidate.resolve())
+        removed = [r for r in self.load_removed() if r.get("id") != song_id]
+        removed.insert(0, {
+            "id": song_id,
+            "title": target["title"],
+            "filename": info.get("filename", ""),
+            "sha256": info.get("sha256", ""),
+            "originalPath": orig_path,
+            "removedAt": datetime.now().astimezone().isoformat(timespec="seconds"),
+        })
+        atomic_json(self.removed_index, removed[:50])
+        return target
+
+    def restore_removed(self, song_id: str):
+        removed = self.load_removed()
+        entry = next((r for r in removed if r.get("id") == song_id), None)
+        if entry is None:
+            raise ValueError("未找到该已移除记录。")
+        orig = entry.get("originalPath") or ""
+        if not orig or not Path(orig).is_file():
+            raise ValueError("原文件已被删除或路径已变更，无法恢复。")
+        songs, warnings = self.import_file(Path(orig))
+        kept = [r for r in self.load_removed() if r.get("id") != song_id]
+        atomic_json(self.removed_index, kept)
+        return songs, warnings
+
+    def forget_removed(self, song_id: str):
+        removed = [r for r in self.load_removed() if r.get("id") != song_id]
+        atomic_json(self.removed_index, removed)

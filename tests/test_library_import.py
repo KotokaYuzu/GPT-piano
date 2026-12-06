@@ -54,7 +54,7 @@ class LibraryImportTests(unittest.TestCase):
 
     def test_batch_json_assigns_unique_ids_and_ignores_supplied_ids(self):
         raw = example()
-        raw["id"] = "take-me-hand"
+        raw["id"] = "window-lights"
         songs, _ = self.library.import_file(self.write_json({"songs": [raw, raw]}))
         self.assertEqual(len(songs), 2)
         self.assertNotEqual(songs[0]["id"], songs[1]["id"])

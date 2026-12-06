@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自由钢琴曲谱</title>
+<style>
+:root{
+  --bg:#f6f5f1; --panel:#ffffff; --panel2:#efede7; --ink:#1b1c1f; --ink2:#6b6f76; --line:#e3e0d8;
+  --accent:#e5533a; --accentInk:#ffffff; --radius:14px; --bw:1px;
+  --font:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --sheetSize:14.5px;
+}
+body[data-theme="mono"]{
+  --bg:#ffffff; --panel:#ffffff; --panel2:#f1f1f1; --ink:#000000; --ink2:#4d4d4d; --line:#000000;
+  --accent:#000000; --accentInk:#ffffff; --radius:0px; --bw:1.5px;
+  --font:"Consolas","Segoe UI","Microsoft YaHei",monospace;
+}
+body[data-theme="midnight"]{
+  --bg:#0e1320; --panel:#161c2b; --panel2:#1e2638; --ink:#eef2fb; --ink2:#8e99b4; --line:#2a3348;
+  --accent:#5ad1ff; --accentInk:#05202b; --radius:14px;
+}
+body[data-theme="sakura"]{
+  --bg:#fdf2f3; --panel:#ffffff; --panel2:#fbe6e9; --ink:#3a2226; --ink2:#9b6e76; --line:#f2d5da;
+  --accent:#ef5f86; --accentInk:#ffffff; --radius:18px;
+}
+body[data-theme="mint"]{
+  --bg:#eff8f3; --panel:#ffffff; --panel2:#e2f1e9; --ink:#15302a; --ink2:#5c8275; --line:#cfe5da;
+  --accent:#17a678; --accentInk:#ffffff; --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  display:flex;flex-direction:column;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:14px;line-height:1.5;overflow:hidden;
+  transition:background .25s,color .25s;-webkit-font-smoothing:antialiased;
+}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:8px}
+
+header{
+  display:flex;align-items:center;gap:10px;padding:12px 18px;
+  background:var(--panel);border-bottom:var(--bw) solid var(--line);flex:none;
+}
+.head-text{flex:1;min-width:0}
+.head-text h1{margin:0;font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.head-text span{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.head-ops{display:flex;align-items:center;gap:6px;flex:none}
+.btn,.chip{
+  border:var(--bw) solid var(--line);background:var(--panel);color:var(--ink);
+  font-size:12px;white-space:nowrap;transition:all .15s;
+}
+.btn{border-radius:10px;padding:5px 11px}
+.chip{border-radius:999px;padding:5px 11px}
+.btn:hover,.chip:hover{border-color:var(--ink)}
+.chip.on,.btn.on{background:var(--accent);color:var(--accentInk);border-color:var(--accent)}
+
+.legend{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;
+  padding:8px 18px;background:var(--panel2);border-bottom:var(--bw) solid var(--line);
+  font-size:11.5px;color:var(--ink2);flex:none;
+}
+.legend code{
+  font-family:"Cascadia Mono",Consolas,ui-monospace,monospace;font-size:11.5px;
+  padding:1px 5px;border-radius:5px;background:var(--panel);border:var(--bw) solid var(--line);color:var(--ink);
+}
+.legend .lg-bk{color:var(--accent);font-weight:700}
+
+main{
+  flex:1;min-height:0;overflow-y:auto;padding:18px 22px 28px;
+  user-select:text;-webkit-user-select:text;
+}
+.paper{
+  max-width:860px;margin:0 auto;background:var(--panel);
+  border:var(--bw) solid var(--line);border-radius:var(--radius);
+  padding:20px 24px 24px;box-shadow:0 4px 20px rgba(0,0,0,.04);
+}
+.sec + .sec{margin-top:20px}
+.sec-name{
+  font-size:12.5px;font-weight:700;color:var(--ink);
+  padding-left:9px;border-left:3px solid var(--accent);margin-bottom:8px;line-height:1.25;
+}
+.line{
+  font-family:"Cascadia Mono",Consolas,ui-monospace,monospace;
+  font-size:var(--sheetSize);line-height:1.95;letter-spacing:.03em;
+  color:var(--ink);white-space:pre-wrap;word-break:break-word;
+}
+.sh-ch{display:inline;padding:1px 3px;margin:0 1px;border-radius:5px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.sh-br{color:var(--ink2);opacity:.7;font-weight:600}
+.sh-bk{color:var(--accent);font-weight:700}
+.sh-oor{color:var(--ink2);opacity:.65}
+.sh-dash{color:var(--ink2);opacity:.55}
+.empty{padding:36px 0;text-align:center;color:var(--ink2);font-size:13px}
+
+footer{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:9px 18px;background:var(--panel);border-top:var(--bw) solid var(--line);
+  font-size:12px;color:var(--ink2);flex:none;
+}
+.zoom{display:inline-flex;align-items:center;gap:4px}
+.zoom button{
+  border:var(--bw) solid var(--line);background:var(--panel2);border-radius:8px;
+  padding:3px 9px;font-size:12px;font-weight:600;color:var(--ink);
+}
+.zoom button:hover{border-color:var(--ink)}
+</style>
+</head>
+<body data-theme="paper">
+<header>
+  <div class="head-text">
+    <h1 id="title">网页版曲谱</h1>
+    <span id="meta">加载中…</span>
+  </div>
+  <div class="head-ops">
+    <button id="melBtn" class="chip" type="button" hidden>仅看旋律</button>
+    <button id="pinBtn" class="chip" type="button" title="窗口置顶，方便单屏对照演奏">置顶</button>
+    <button id="copyBtn" class="btn" type="button">复制曲谱</button>
+  </div>
+</header>
+<div class="legend">
+  <span>白键 <code>1-0 / q-m</code></span>
+  <span>黑键(Shift) <code class="lg-bk">A-Z !@$%^*(</code></span>
+  <span>和弦 <code>[abc]</code></span>
+  <span>超出 1~m 范围 <code>○</code></span>
+  <span>停顿 <code>- / --</code></span>
+</div>
+<main id="scroll">
+  <div class="paper" id="body"><div class="empty">正在读取曲谱…</div></div>
+</main>
+<footer>
+  <span id="stats"></span>
+  <div class="zoom" aria-label="字号调节">
+    <button id="zoomOut" type="button" title="缩小字号">A-</button>
+    <button id="zoomIn" type="button" title="放大字号">A+</button>
+  </div>
+</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const web = window.chrome?.webview;
+const SHIFT_BLACK = new Set("!@$%^*(" .split("").concat("QWETYIOPSDGHJLZCVB".split("")));
+let plainText = "", currentMelody = false, pinned = false;
+let fontSize = Number(localStorage.getItem("starry-sheet-font")) || 14.5;
+const applyFont = () => {
+  fontSize = Math.min(24, Math.max(11, fontSize));
+  document.documentElement.style.setProperty("--sheetSize", fontSize + "px");
+  try { localStorage.setItem("starry-sheet-font", String(fontSize)); } catch {}
+};
+applyFont();
+
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function formatInner(str){
+  let out = "";
+  for (const ch of str) {
+    if (ch === "○") out += '<span class="sh-oor">○</span>';
+    else if (SHIFT_BLACK.has(ch)) out += `<span class="sh-bk">${esc(ch)}</span>`;
+    else out += esc(ch);
+  }
+  return out;
+}
+function renderLine(line){
+  let html = "", i = 0;
+  while (i < line.length) {
+    const ch = line[i];
+    if (ch === "[") {
+      const end = line.indexOf("]", i + 1);
+      if (end > i) {
+        html += `<span class="sh-ch"><span class="sh-br">[</span>${formatInner(line.slice(i + 1, end))}<span class="sh-br">]</span></span>`;
+        i = end + 1;
+        continue;
+      }
+    }
+    if (ch === "-") {
+      let j = i;
+      while (j < line.length && line[j] === "-") j++;
+      html += `<span class="sh-dash">${line.slice(i, j)}</span>`;
+      i = j;
+      continue;
+    }
+    if (ch === "○") html += '<span class="sh-oor">○</span>';
+    else if (SHIFT_BLACK.has(ch)) html += `<span class="sh-bk">${esc(ch)}</span>`;
+    else html += esc(ch);
+    i++;
+  }
+  return html;
+}
+function renderSheet(data){
+  plainText = data.plainText || "";
+  currentMelody = Boolean(data.melodyOnly);
+  document.title = `${data.title} · 自由钢琴曲谱`;
+  $("title").textContent = `${data.title} · 网页版曲谱`;
+  const parts = [data.edition, data.melodyOnly ? "纯旋律" : "完整声部", `${data.bpm} BPM`];
+  if (data.transpose) parts.push(`移调 ${data.transpose > 0 ? "+" : ""}${data.transpose}`);
+  $("meta").textContent = parts.filter(Boolean).join("  ·  ");
+  const melBtn = $("melBtn");
+  melBtn.hidden = !data.melodyAvailable;
+  melBtn.classList.toggle("on", currentMelody);
+  $("stats").textContent = `共 ${data.totalNotes} 音 · 1~m 键位覆盖 ${data.coverage}%` +
+    (data.outOfRangeNotes ? ` · 超范围空符 ○ 共 ${data.outOfRangeNotes} 音` : " · 全部在 1~m 键位内");
+  if (!data.sections || !data.sections.length) {
+    $("body").innerHTML = '<div class="empty">当前曲目暂无可显示的音符。</div>';
+  } else {
+    $("body").innerHTML = data.sections.map(sec =>
+      `<div class="sec"><div class="sec-name">${esc(sec.name)}</div>` +
+      sec.lines.map(l => `<div class="line">${renderLine(l)}</div>`).join("") +
+      `</div>`
+    ).join("");
+  }
+  $("scroll").scrollTop = 0;
+  $("copyBtn").textContent = "复制曲谱";
+}
+
+$("zoomIn").onclick = () => { fontSize += 1.5; applyFont(); };
+$("zoomOut").onclick = () => { fontSize -= 1.5; applyFont(); };
+$("pinBtn").onclick = () => {
+  pinned = !pinned;
+  $("pinBtn").classList.toggle("on", pinned);
+  $("pinBtn").textContent = pinned ? "已置顶" : "置顶";
+  web?.postMessage({ op: "setPin", pinned });
+};
+$("melBtn").onclick = () => {
+  web?.postMessage({ op: "requestMelody", melody: !currentMelody });
+};
+$("copyBtn").onclick = async () => {
+  if (!plainText) return;
+  try {
+    await navigator.clipboard.writeText(plainText);
+    $("copyBtn").textContent = "已复制 ✓";
+    setTimeout(() => { $("copyBtn").textContent = "复制曲谱"; }, 1600);
+  } catch {
+    $("copyBtn").textContent = "复制失败";
+    setTimeout(() => { $("copyBtn").textContent = "复制曲谱"; }, 1600);
+  }
+};
+
+web?.addEventListener("message", ({ data }) => {
+  if (!data) return;
+  if (data.theme) document.body.dataset.theme = data.theme;
+  if (typeof data.pinned === "boolean") {
+    pinned = data.pinned;
+    $("pinBtn").classList.toggle("on", pinned);
+    $("pinBtn").textContent = pinned ? "已置顶" : "置顶";
+  }
+  if (data.sheet) renderSheet(data.sheet);
+});
+web?.postMessage({ op: "ready" });
+</script>
+</body>
+</html>

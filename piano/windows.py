@@ -119,7 +119,7 @@ class FreePianoOutput:
         self.api = api or WindowsAPI(); self.exe = Path(exe).resolve(); self.stop = stop
         self.window = None; self.started = False; self.held = {}; self.map_path = None
         C.set_last_error(0)
-        self.mutex = self.api.kernel.CreateMutexW(None, True, "Local\\GPTFreePianoTransport")
+        self.mutex = self.api.kernel.CreateMutexW(None, True, "Local\\StarryPianoTransport")
         if not self.mutex: raise C.WinError(C.get_last_error())
         if C.get_last_error() == 183:
             self.api.kernel.CloseHandle(self.mutex); self.mutex=None
